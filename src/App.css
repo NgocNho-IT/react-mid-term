@@ -1,38 +1,21 @@
-.App {
-  text-align: center;
+.cat-card { 
+  transition: 0.3s; 
+  border-radius: 20px !important; 
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.cat-card:hover { 
+  transform: translateY(-10px); 
+  box-shadow: 0 15px 30px rgba(25, 135, 84, 0.2) !important; 
+  border-color: #198754 !important; 
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.logo-img { 
+  width: 80px; 
+  height: 80px; 
+  object-fit: contain; 
+  transition: 0.3s; 
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.cat-card:hover .logo-img { 
+  transform: scale(1.1); 
 }
